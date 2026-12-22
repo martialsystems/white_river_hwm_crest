@@ -1,6 +1,6 @@
 # Agent notes: white_river_hwm_crest
 
-Public GitHub. MIT. Question: Do August 2026 high-water marks land on the Nora HAND wet mask at 21.18 ft?
+Public GitHub. MITNC-1.0. Question: Do August 2026 high-water marks land on the Nora HAND wet mask at 21.18 ft?
 
 Sibling https://github.com/martialsystems/white_river_stage_inundation is frozen. Do not edit it. Do not rewrite `three_wet.png`. Do not test FEMA. Do not test SIR 2011. Two figures max, then stop.
 
